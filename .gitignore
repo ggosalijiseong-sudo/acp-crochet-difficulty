@@ -1,0 +1,21 @@
+data/*
+images/
+outputs/
+outputs_sample/
+*.xlsx
+*.csv
+*.pdf
+*.jpg
+*.png
+*.keras
+*.joblib
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+!data/crochet_data.csv
+
+# 로컬 전용 파일
+Claude outputs/
+*_수정전백업.ipynb
